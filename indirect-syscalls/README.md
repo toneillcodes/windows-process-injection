@@ -11,6 +11,12 @@ Indirect System Calls is an evasion technique where user-mode code extracts clea
 
 ---
 
+## Examples
+* [indirect-syscalls-ex.c](indirect-syscalls-ex.c)
+* [indirect-syscalls.asm](indirect-syscalls.asm)
+
+---
+
 ## Execution Steps
 1. **Clean SSN Extraction:** Uses PEB and EAT parsing (`GetSSNByName`) to obtain the original syscall numbers directly from an unhooked copy of `ntdll.dll` on disk, bypassing any memory-resident inline hooks.
 2. **Gadget Resolution:** Queries the base address of each target NT API in the loaded `ntdll.dll` and offsets into the stub (`+ 0x12`) to locate the native `syscall; ret` instructions.

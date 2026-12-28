@@ -11,6 +11,13 @@ The use of direct syscalls is an EDR evasion technique where an executable manua
 
 ---
 
+## Examples
+* [direct-syscalls-eb.c](direct-syscalls-eb.c)
+* [direct-syscalls-ex.c](direct-syscalls-ex.c)
+* [direct-syscalls.asm](direct-syscalls.asm)
+
+---
+
 ## Execution Steps
 
 1. **System Service Number (SSN) Identification:** The System Service Numbers corresponding to target native APIs (`NtAllocateVirtualMemory`, `NtWriteVirtualMemory`, `NtCreateThreadEx`, etc.) are pre-identified for the specific target OS architecture/build (such as Windows Server 2025) and defined as constants within the assembly implementation.

