@@ -1,4 +1,6 @@
 # Bring Your Own Unwind Data
-klezVirus
-Examples and other information coming soon with a nicely packaged PoC.
-Placing this in another repo to avoid the GPL license.
+klezVirus' Bring Your Own Unwind Data (BYOUD) — Rather than constructing a synthetic stack that looks correct to a stack walker, BYOUD manipulates the PE exception-directory metadata that the stack walker consults — rewriting the ground truth rather than faking the evidence. Its seven techniques span the full spectrum of metadata subversion: in-place UNWIND_INFO tampering (UNWIND_DATA_TAMPER), donor-frame UnwindData RVA substitution (UNWIND_DATA_HIJACK), .pdata entry hijacking to cover a shellcode address range (RT_FUNCTION_HIJACK), appending entirely new RUNTIME_FUNCTION and UNWIND_INFO records to the exception directory (RT_FUNCTION_INJECT), and three variants of dynamic registration via RtlAddFunctionTable with differing debugger and EDR visibility characteristics. The central insight — that UNWIND_INFO is not a read-only compiler artifact but a live data structure that can be authored, substituted, or extended at runtime — is what the "Bring Your Own" framing captures.
+
+## References
+* [Fantastic unwind information and where to find them, klezVirus](https://klezvirus.github.io/posts/Byoud/)
+* [BYOUD Framework, klezVirus](https://github.com/klezVirus/BYOUD)

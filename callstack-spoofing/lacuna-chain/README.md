@@ -1,3 +1,12 @@
+# LACUNA Chain
+
+## Prior Art
+This section is based on the following research by Mohamed Alzhrani [@0xmaz](https://0xmaz.me/)
+* [HookChain: A Deep Dive into Advanced EDR Bypass Techniques](https://0xmaz.me/posts/HookChain-A-Deep-Dive-into-Advanced-EDR-Bypass-Techniques/)
+* [LACUNA Chain: Ghost Frames — defeats all EDR layers of call-stack-based detection](https://0xmaz.me/posts/LACUNA-Chain-Ghost-Frames-defeats-All-EDR-layers-of-call-stack-based-detection/)
+
+## Forked Repository
+https://github.com/toneillcodes/LACUNA-Chain forked from https://github.com/MazX0p/LACUNA-Chain
 
 ```
 ODPC-LAB-DEVBOX 07/07/2026 02:19:54

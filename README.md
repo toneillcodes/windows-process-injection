@@ -11,10 +11,12 @@ A collection of examples intended to demonstrate the fundamentals and provide a 
 
 ## Techniques
 * [Dynamic Function Resolution](dynamic-function-resolution/README.md)
-* [Module Stomping](module-stomping/README.md)
-* [Walking the PEB and EAT](walking-peb-eat/README.md)
 * [Direct Syscalls](direct-syscalls/README.md)
 * [Indirect Syscalls](indirect-syscalls/README.md)
+* [Module Stomping](module-stomping/README.md)
+* [Walking the PEB and EAT](walking-peb-eat/README.md)
+* [APC Injection](apc-injection/README.md)
+* [Fiber Injection](fiber-injection/README.md)
 * [Thread Pool Injection](thread-pool-injection/README.md)
 
 ## Blog Posts
